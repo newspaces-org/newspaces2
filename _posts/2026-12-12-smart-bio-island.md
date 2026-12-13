@@ -6,7 +6,7 @@ slug: smart-bio-island
 tags: ["Sea", "Infrastructure", "Environments"]
 image: /assets/articles/smart-bio-island/cover.jpg
 thumbnail: /assets/articles/smart-bio-island/cover-thumb.jpg
-excerpt: "A floating platform made largely from regional, biodegradable materials, designed to grow together with the living plants on and beneath it — and to build itself out of the pollution it removes."
+excerpt: "A floating platform made largely from regional, biodegradable materials, designed to grow together with the living plants on and beneath it — and to build itself out of the pollution it removes…"
 ---
 
 Where do the boundaries of human habitat lie? We tend to imagine the development of new spaces as technological expansion built from concrete, steel, and plastic. The non-profit association “Neue Räume für die Menschheit” (New Spaces for Mankind) is exploring a different direction: a floating platform made largely from regional, biodegradable materials, designed to grow together with the living plants on and beneath it. We call the concept **Smart Bio-Island**.
